@@ -16,7 +16,7 @@ JOOUST — Computer Security & Digital Forensics | Kenya
 
 ## About
 
-Cybersecurity and Digital Forensics student focused on defensive security, vulnerability assessment, and incident response. Active CTF competitor and mentor with hands-on experience in labs, mentoring, and secure development.
+Cybersecurity and Digital Forensics student focused on defensive security, vulnerability assessment, and incident response. Active CTF competitor and mentor with hands-on experience in labs, mentoring, and competitive cybersecurity challenges.
 
 ### Areas of focus
 - Penetration testing & web security
@@ -79,6 +79,7 @@ Frameworks & platforms: Django, Laravel, Next.js, Docker, PostgreSQL, GitHub Act
 <div align="center">
 
 [![Followers](https://img.shields.io/github/followers/Mathewrean?label=Followers&style=for-the-badge)](https://github.com/Mathewrean)
+[![Profile Views](https://komarev.com/ghpvc/?username=Mathewrean&style=for-the-badge)](https://github.com/Mathewrean)
 [![Repo Stars](https://img.shields.io/github/stars/Mathewrean/Mathewrean?style=for-the-badge)](https://github.com/Mathewrean/Mathewrean/stargazers)
 [![Open Issues](https://img.shields.io/github/issues/Mathewrean/Mathewrean?style=for-the-badge)](https://github.com/Mathewrean/Mathewrean/issues)
 
